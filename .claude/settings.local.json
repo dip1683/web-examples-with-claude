@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Path \"c:\\\\claude\\\\web site examples\" -Recurse -Force | Select-Object FullName | ForEach-Object { $_.FullName })",
+      "Bash(python -m http.server 8080)",
+      "PowerShell(Start-Process \"http://localhost:8080\")"
+    ]
+  }
+}

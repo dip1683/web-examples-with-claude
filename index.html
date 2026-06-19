@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>leftclick – AI Growth Partner for B2B</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['DM Sans', 'Arial', 'sans-serif'] },
+          colors: {
+            ink: '#0d0d0d',
+            'off-white': '#f7f7f8',
+          },
+          fontSize: { base: '1.25vw' },
+          lineHeight: { snug: '130%' },
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { font-size: 1.25vw; }
+    body {
+      background-color: #f7f7f8;
+      color: #000;
+      font-family: 'DM Sans', Arial, sans-serif;
+      font-size: 1rem;
+      font-weight: 400;
+      line-height: 130%;
+      -webkit-font-smoothing: antialiased;
+    }
+    .btn-pill {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      padding: 0.65rem 1.4rem;
+      border-radius: 9999px;
+      font-weight: 500;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: opacity .2s;
+    }
+    .btn-pill:hover { opacity: .85; }
+    .arrow { display: inline-block; }
+  </style>
+</head>
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <nav style="background:#0d0d0d;" class="sticky top-0 z-50 px-10 py-4 flex items-center justify-between">
+    <div class="flex items-center gap-10">
+      <!-- HSBC logo -->
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 36" width="80" height="36">
+        <polygon points="0,0 18,0 36,18 18,36 0,36" fill="#DB0011"/>
+        <polygon points="18,0 36,0 36,18" fill="#fff"/>
+        <polygon points="36,18 36,36 18,36" fill="#fff"/>
+        <text x="42" y="24" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#fff" letter-spacing="0.5">HSBC</text>
+      </svg>
+      <a href="#" class="text-white font-semibold text-lg tracking-tight">leftclick</a>
+      <div class="hidden md:flex gap-7 text-sm text-gray-400">
+        <a href="#" class="hover:text-white transition-colors">Services</a>
+        <a href="#" class="hover:text-white transition-colors">Work</a>
+        <a href="#" class="hover:text-white transition-colors">Team</a>
+        <a href="#" class="hover:text-white transition-colors">Blog</a>
+        <a href="#" class="hover:text-white transition-colors">Pricing</a>
+      </div>
+    </div>
+    <a href="#" class="btn-pill text-white border border-gray-600 hover:border-white text-sm">
+      Get started <span class="arrow">→</span>
+    </a>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section style="background:#0d0d0d;" class="px-10 pt-20 pb-0 overflow-hidden">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 items-end">
+      <div class="pb-20">
+        <h1 class="text-white font-bold leading-[1.1]" style="font-size:clamp(2rem,4vw,4.5rem);">
+          The definitive AI growth partner for fast-moving B2B companies.
+        </h1>
+        <div class="mt-8">
+          <a href="#" class="btn-pill bg-white text-black text-sm font-semibold">
+            Sign up <span class="arrow">↓</span>
+          </a>
+        </div>
+      </div>
+      <div class="flex items-end justify-center">
+        <img src="https://placehold.co/580x460/c5a880/5a3820?text=Team+Photo" alt="Team" class="rounded-t-2xl w-full max-w-sm object-cover" style="max-height:360px;">
+      </div>
+    </div>
+  </section>
+
+  <!-- ── STATS BAR ── -->
+  <section style="background:#0d0d0d;border-top:1px solid #222;" class="px-10 py-12">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 items-start">
+      <div>
+        <p class="text-white font-bold" style="font-size:clamp(1.4rem,2.5vw,2.8rem); line-height:1.2;">
+          $10M+ in revenue generated for clients
+        </p>
+      </div>
+      <div>
+        <p class="text-gray-400 text-sm leading-relaxed max-w-sm">
+          Since 2019, we've helped fast-moving B2B companies deploy AI across their entire growth stack — from demand gen to deal close. Our team builds the systems, runs the plays, and tracks the revenue.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SERVICE TABS ── -->
+  <section class="px-10 py-5 border-b border-gray-200" style="background:#f7f7f8;">
+    <div class="max-w-7xl mx-auto flex gap-6 flex-wrap text-sm font-medium text-gray-500">
+      <button class="text-black border-b-2 border-black pb-1">All</button>
+      <button class="hover:text-black pb-1">Demand Gen</button>
+      <button class="hover:text-black pb-1">Paid Media</button>
+      <button class="hover:text-black pb-1">Content</button>
+      <button class="hover:text-black pb-1">Outbound</button>
+      <button class="hover:text-black pb-1">CRM & Ops</button>
+      <button class="hover:text-black pb-1">Analytics</button>
+    </div>
+  </section>
+
+  <!-- ── SOME OF OUR WORK ── -->
+  <section class="px-10 py-20" style="background:#f7f7f8;">
+    <div class="max-w-7xl mx-auto">
+      <p class="text-sm text-gray-500 mb-10">Some of our work.</p>
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <div class="group cursor-pointer">
+          <div class="rounded-xl overflow-hidden mb-4" style="background:#1a1a1a; height:220px;">
+            <img src="https://placehold.co/560x440/1a1a1a/555?text=GeneralApp" alt="GeneralApp" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity">
+          </div>
+          <p class="font-semibold text-sm text-black">GeneralApp</p>
+          <p class="text-xs text-gray-500 mt-1">Demand Gen · Paid Media</p>
+        </div>
+        <!-- Card 2 -->
+        <div class="group cursor-pointer">
+          <div class="rounded-xl overflow-hidden mb-4" style="background:#111; height:220px;">
+            <img src="https://placehold.co/560x440/111111/555?text=Dollar+Media+Corp" alt="Dollar Media Corp" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity">
+          </div>
+          <p class="font-semibold text-sm text-black">Dollar Media Corp</p>
+          <p class="text-xs text-gray-500 mt-1">Content · Outbound</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="group cursor-pointer">
+          <div class="rounded-xl overflow-hidden mb-4" style="background:#222; height:220px;">
+            <img src="https://placehold.co/560x440/222222/666?text=HVAC+UK" alt="HVAC UK" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity">
+          </div>
+          <p class="font-semibold text-sm text-black">HVAC UK</p>
+          <p class="text-xs text-gray-500 mt-1">CRM & Ops · Analytics</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── BUILDING WITH AI SINCE 2019 ── -->
+  <section class="px-10 py-20 border-t border-gray-200" style="background:#f7f7f8;">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-start">
+      <div>
+        <h2 class="font-bold leading-tight" style="font-size:clamp(1.6rem,3vw,3.2rem);">
+          Building with AI<br>since 2019.
+        </h2>
+      </div>
+      <div class="text-sm text-gray-600 leading-relaxed space-y-4">
+        <p>
+          We started leftclick when GPT-3 was still a research paper. Since then we've built AI-assisted pipelines for 60+ B2B companies ranging from seed-stage startups to $100M+ ARR businesses.
+        </p>
+        <p>
+          What separates us from the hype: we only deploy what we've proven in our own business first. Every workflow, every prompt, every automation — battle-tested before it touches a client.
+        </p>
+        <a href="#" class="inline-flex items-center gap-2 text-black font-semibold underline underline-offset-4 mt-2">
+          Our story <span>→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TEAM ── -->
+  <section class="px-10 py-20 border-t border-gray-200" style="background:#f7f7f8;">
+    <div class="max-w-7xl mx-auto">
+
+      <!-- HSBC logo badge -->
+      <div class="flex items-center gap-3 mb-12">
+        <p class="text-xs text-gray-400 uppercase tracking-widest">Featured client</p>
+        <!-- HSBC SVG logo -->
+        <div class="flex items-center gap-2 opacity-70">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 36" width="72" height="36">
+            <!-- HSBC hexagonal mark -->
+            <polygon points="0,0 18,0 36,18 18,36 0,36" fill="#DB0011"/>
+            <polygon points="18,0 36,0 36,18" fill="#fff"/>
+            <polygon points="36,18 36,36 18,36" fill="#fff"/>
+            <!-- HSBC text -->
+            <text x="40" y="23" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#DB0011" letter-spacing="0.5">HSBC</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-4 gap-10">
+        <!-- Mansi -->
+        <div>
+          <div class="w-24 h-24 rounded-full overflow-hidden mb-5 bg-gray-200">
+            <img src="dipayan%20bhai_png.png" alt="Dipayan Bhowmik" class="w-full h-full object-cover">
+          </div>
+          <p class="font-semibold text-sm">Dipayan Bhowmik</p>
+          <p class="text-xs mb-1" style="color:#DB0011;">HSBC</p>
+          <p class="text-xs text-gray-500 mb-3">Client Partner</p>
+          <p class="text-xs text-gray-600 leading-relaxed">
+            Leads strategic partnerships at HSBC, connecting enterprise clients with AI-driven growth solutions across global markets.
+          </p>
+        </div>
+        <!-- Nick -->
+        <div>
+          <div class="w-24 h-24 rounded-full overflow-hidden mb-5 bg-gray-200">
+            <img src="https://placehold.co/200x200/c9bfb0/5a4a3a?text=NS" alt="Nick Saraev" class="w-full h-full object-cover">
+          </div>
+          <p class="font-semibold text-sm">Nick Saraev</p>
+          <p class="text-xs text-gray-500 mb-3">Co-founder & CEO</p>
+          <p class="text-xs text-gray-600 leading-relaxed">
+            Former ML engineer turned growth hacker. Nick has built AI systems for companies across SaaS, fintech, and professional services since 2019.
+          </p>
+        </div>
+        <!-- Cody -->
+        <div>
+          <div class="w-24 h-24 rounded-full overflow-hidden mb-5 bg-gray-200">
+            <img src="https://placehold.co/200x200/b0bfc9/3a4a5a?text=CM" alt="Cody McLean" class="w-full h-full object-cover">
+          </div>
+          <p class="font-semibold text-sm">Cody McLean</p>
+          <p class="text-xs text-gray-500 mb-3">Co-founder & COO</p>
+          <p class="text-xs text-gray-600 leading-relaxed">
+            Ops-obsessed systems thinker. Cody architects the client delivery machine that makes leftclick scale without sacrificing quality.
+          </p>
+        </div>
+        <!-- George -->
+        <div>
+          <div class="w-24 h-24 rounded-full overflow-hidden mb-5 bg-gray-200">
+            <img src="https://placehold.co/200x200/b0c9b8/3a5a42?text=GC" alt="George Cho" class="w-full h-full object-cover">
+          </div>
+          <p class="font-semibold text-sm">George Cho</p>
+          <p class="text-xs text-gray-500 mb-3">Head of Growth</p>
+          <p class="text-xs text-gray-600 leading-relaxed">
+            Paid media veteran with $8M+ in managed spend. George runs client acquisition programs across LinkedIn, Meta, and Google.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── WE DON'T JUST ADVISE. WE BUILD. ── -->
+  <section style="background:#0d0d0d;" class="px-10 py-20">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="text-white font-bold mb-14" style="font-size:clamp(1.6rem,3vw,3.2rem);">
+        We don't just advise. We build.
+      </h2>
+      <div class="grid md:grid-cols-4 gap-5">
+        <div class="border border-gray-700 rounded-2xl p-6">
+          <div class="text-2xl mb-4">⚡</div>
+          <h3 class="text-white font-semibold text-sm mb-2">AI Demand Gen</h3>
+          <p class="text-gray-400 text-xs leading-relaxed">Full-funnel content and distribution systems powered by LLMs. We build the engine, you own the pipeline.</p>
+        </div>
+        <div class="border border-gray-700 rounded-2xl p-6">
+          <div class="text-2xl mb-4">🎯</div>
+          <h3 class="text-white font-semibold text-sm mb-2">Paid Media & CRO</h3>
+          <p class="text-gray-400 text-xs leading-relaxed">Data-driven paid programs with AI-assisted creative testing. We manage the spend and optimize weekly.</p>
+        </div>
+        <div class="border border-gray-700 rounded-2xl p-6">
+          <div class="text-2xl mb-4">📤</div>
+          <h3 class="text-white font-semibold text-sm mb-2">Outbound Systems</h3>
+          <p class="text-gray-400 text-xs leading-relaxed">Personalized outbound at scale using AI enrichment, signal-based triggers, and automated sequences.</p>
+        </div>
+        <div class="border border-gray-700 rounded-2xl p-6">
+          <div class="text-2xl mb-4">🔁</div>
+          <h3 class="text-white font-semibold text-sm mb-2">CRM & RevOps</h3>
+          <p class="text-gray-400 text-xs leading-relaxed">CRM architecture, pipeline hygiene, and revenue reporting so your team always knows what's working.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── AND WE TEACH, TOO ── -->
+  <section class="px-10 py-20 border-t border-gray-200" style="background:#f7f7f8;">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+      <div>
+        <p class="text-sm text-gray-500 mb-4">And we teach, too.</p>
+        <div class="flex gap-12 mb-8">
+          <div>
+            <p class="font-bold text-black" style="font-size:clamp(1.6rem,2.5vw,2.4rem);">20M+</p>
+            <p class="text-xs text-gray-500 mt-1">content views</p>
+          </div>
+          <div>
+            <p class="font-bold text-black" style="font-size:clamp(1.6rem,2.5vw,2.4rem);">126K+</p>
+            <p class="text-xs text-gray-500 mt-1">newsletter readers</p>
+          </div>
+          <div>
+            <p class="font-bold text-black" style="font-size:clamp(1.6rem,2.5vw,2.4rem);">400K+</p>
+            <p class="text-xs text-gray-500 mt-1">social followers</p>
+          </div>
+        </div>
+        <a href="#" class="btn-pill bg-black text-white text-sm">
+          Read the blog <span>→</span>
+        </a>
+      </div>
+      <div class="text-sm text-gray-600 leading-relaxed">
+        <p>
+          We publish everything we learn. Our newsletter, YouTube channel, and Twitter/X threads break down the exact AI workflows we use for clients — no fluff, no gatekeeping.
+        </p>
+        <p class="mt-4">
+          If you want to run these systems yourself, we'll show you how. If you'd rather have us run them, we can do that too.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FROM FIRST CALL TO LAUNCH ── -->
+  <section class="px-10 py-20 border-t border-gray-200" style="background:#f7f7f8;">
+    <div class="max-w-7xl mx-auto">
+      <p class="text-sm text-gray-500 mb-14">From first call to launch.</p>
+      <div class="grid md:grid-cols-4 gap-8">
+        <div class="border-t-2 border-black pt-5">
+          <p class="text-xs text-gray-400 mb-3">01</p>
+          <h3 class="font-semibold text-sm mb-2">Funnel top audit</h3>
+          <p class="text-xs text-gray-500 leading-relaxed">We review your current stack, ICP, and messaging to find the biggest growth levers before we build anything.</p>
+        </div>
+        <div class="border-t-2 border-black pt-5">
+          <p class="text-xs text-gray-400 mb-3">02</p>
+          <h3 class="font-semibold text-sm mb-2">Proposal</h3>
+          <p class="text-xs text-gray-500 leading-relaxed">Custom scope, timeline, and pricing built around your goals — no retainer templates, no copy-paste decks.</p>
+        </div>
+        <div class="border-t-2 border-black pt-5">
+          <p class="text-xs text-gray-400 mb-3">03</p>
+          <h3 class="font-semibold text-sm mb-2">Project</h3>
+          <p class="text-xs text-gray-500 leading-relaxed">We build the systems, run the plays, and report weekly on what's moving the needle and what's next.</p>
+        </div>
+        <div class="border-t-2 border-black pt-5">
+          <p class="text-xs text-gray-400 mb-3">04</p>
+          <h3 class="font-semibold text-sm mb-2">Ongoing management</h3>
+          <p class="text-xs text-gray-500 leading-relaxed">Most clients stay on a monthly retainer. We keep iterating, optimizing, and expanding as you grow.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── READY TO SCALE ── -->
+  <section style="background:#0d0d0d;" class="px-10 py-24 text-center">
+    <div class="max-w-xl mx-auto">
+      <h2 class="text-white font-bold mb-4" style="font-size:clamp(1.6rem,3vw,3rem);">
+        Ready to scale with AI?
+      </h2>
+      <p class="text-gray-400 text-sm mb-10">
+        Book a free 30-minute audit call. We'll show you exactly where AI can move the needle in your growth stack.
+      </p>
+      <form class="flex gap-3 max-w-sm mx-auto" onsubmit="return false;">
+        <input
+          type="email"
+          placeholder="your@email.com"
+          class="flex-1 bg-transparent border border-gray-600 rounded-full px-5 py-3 text-white text-sm placeholder-gray-500 focus:outline-none focus:border-gray-400"
+        >
+        <button class="btn-pill bg-white text-black text-sm font-semibold px-6">
+          Submit <span>→</span>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer style="background:#0d0d0d; border-top:1px solid #222;" class="px-10 py-14">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-5 gap-10 mb-12">
+      <div class="md:col-span-2">
+        <p class="text-white font-semibold text-lg mb-3">leftclick</p>
+        <p class="text-gray-500 text-xs leading-relaxed max-w-xs">
+          The definitive AI growth partner for fast-moving B2B companies.
+        </p>
+      </div>
+      <div>
+        <p class="text-gray-400 text-xs font-semibold uppercase tracking-widest mb-4">Services</p>
+        <ul class="space-y-2.5 text-gray-500 text-xs">
+          <li><a href="#" class="hover:text-white transition-colors">Demand Gen</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Paid Media</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Outbound</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">CRM & Ops</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-gray-400 text-xs font-semibold uppercase tracking-widest mb-4">Company</p>
+        <ul class="space-y-2.5 text-gray-500 text-xs">
+          <li><a href="#" class="hover:text-white transition-colors">Work</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Team</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Blog</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-gray-400 text-xs font-semibold uppercase tracking-widest mb-4">Social</p>
+        <ul class="space-y-2.5 text-gray-500 text-xs">
+          <li><a href="#" class="hover:text-white transition-colors">Twitter / X</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">LinkedIn</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center gap-3 text-xs text-gray-600">
+      <span>© 2024 leftclick. All rights reserved.</span>
+      <div class="flex gap-6">
+        <a href="#" class="hover:text-gray-400 transition-colors">Privacy</a>
+        <a href="#" class="hover:text-gray-400 transition-colors">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

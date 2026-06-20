@@ -1,0 +1,29 @@
+make an image compression web app (like tinyPNG) that works completely in browser without any external APIs. It shold : 
+
+- have a drag and rop interface to upload images 
+-show before and after file sizes for each image 
+-allow users to download compressed images or copy to clipboard 
+-support common formats: JPG PNG
+
+USe your Askuserquestion tool to clarify any deatils about the features 
+
+
+https://www.youtube.com/watch?v=QoQBzR1NIqI
+
+https://www.youtube.com/watch?v=gHB4JFG9i3k - chk 
+=============
+https://godly.website/
+https://21st.dev/home
+https://excalidraw.com/
+
+https://www.iloveimg.com/resize-image/resize-png
+
+
+https://mcpservers.org/ - mcp servers
+
+**claude code power users in twitter 
+
+whisper flow 
+
+find clude best practices on https://x.com/home
+
